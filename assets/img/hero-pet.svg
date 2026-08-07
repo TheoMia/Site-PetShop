@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960" width="900" height="960" role="img" aria-label="Cachorro sorridente tomando banho, cercado de espuma">
+  <title>Cachorro tomando banho no pet shop</title>
+
+  <!-- Ilustração provisória — substituir por foto real (retrato ~900x960) -->
+  <defs>
+    <clipPath id="frame"><rect width="900" height="960" rx="0"/></clipPath>
+    <g id="paw">
+      <ellipse cx="16" cy="20.5" rx="6.2" ry="5.2"/>
+      <circle cx="8.8" cy="13" r="2.7"/>
+      <circle cx="23.2" cy="13" r="2.7"/>
+      <circle cx="13.8" cy="8.8" r="2.5"/>
+      <circle cx="20.2" cy="8.8" r="2.5"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Fundo -->
+    <rect width="900" height="960" fill="#EAF5F3"/>
+    <circle cx="450" cy="400" r="330" fill="#FFF6E2"/>
+
+    <!-- Patinhas decorativas -->
+    <g fill="#4A9B8E" opacity=".12">
+      <use href="#paw" transform="translate(90 120) rotate(-18) scale(2.6)"/>
+      <use href="#paw" transform="translate(760 210) rotate(16) scale(2)"/>
+      <use href="#paw" transform="translate(120 780) rotate(10) scale(1.7)"/>
+    </g>
+
+    <!-- Chuveirinho -->
+    <g>
+      <rect x="686" y="70" width="26" height="120" rx="13" fill="#5F7069"/>
+      <rect x="632" y="176" width="134" height="44" rx="22" fill="#4A9B8E"/>
+      <g fill="#9FD4CB">
+        <rect x="660" y="228" width="10" height="46" rx="5"/>
+        <rect x="694" y="240" width="10" height="62" rx="5"/>
+        <rect x="728" y="228" width="10" height="46" rx="5"/>
+      </g>
+    </g>
+
+    <!-- Banheira -->
+    <rect x="120" y="640" width="660" height="250" rx="86" fill="#FFFFFF"/>
+    <rect x="96" y="606" width="708" height="62" rx="31" fill="#FFC857"/>
+    <rect x="176" y="880" width="52" height="52" rx="18" fill="#F0B02F"/>
+    <rect x="672" y="880" width="52" height="52" rx="18" fill="#F0B02F"/>
+
+    <!-- Cachorro -->
+    <g>
+      <!-- corpo dentro da banheira -->
+      <ellipse cx="450" cy="700" rx="196" ry="150" fill="#F7E0C3"/>
+      <!-- patinhas apoiadas na borda -->
+      <ellipse cx="326" cy="628" rx="46" ry="34" fill="#FDF1E2"/>
+      <ellipse cx="574" cy="628" rx="46" ry="34" fill="#FDF1E2"/>
+
+      <!-- orelhas -->
+      <ellipse cx="318" cy="410" rx="46" ry="92" fill="#E4BE92" transform="rotate(-12 318 410)"/>
+      <ellipse cx="582" cy="410" rx="46" ry="92" fill="#E4BE92" transform="rotate(12 582 410)"/>
+
+      <!-- cabeça -->
+      <circle cx="450" cy="404" r="140" fill="#F7E0C3"/>
+      <!-- mancha no olho -->
+      <ellipse cx="527" cy="372" rx="52" ry="46" fill="#E4BE92"/>
+
+      <!-- olhos felizes -->
+      <path d="M368 382q22-26 44 0" fill="none" stroke="#23342F" stroke-width="10" stroke-linecap="round"/>
+      <path d="M510 382q22-26 44 0" fill="none" stroke="#23342F" stroke-width="10" stroke-linecap="round"/>
+
+      <!-- bochechas -->
+      <ellipse cx="344" cy="432" rx="26" ry="17" fill="#FFB3A0" opacity=".55"/>
+      <ellipse cx="576" cy="432" rx="26" ry="17" fill="#FFB3A0" opacity=".55"/>
+
+      <!-- focinho -->
+      <ellipse cx="460" cy="482" rx="72" ry="54" fill="#FDF1E2"/>
+      <ellipse cx="460" cy="456" rx="24" ry="18" fill="#23342F"/>
+      <path d="M460 476v18" stroke="#23342F" stroke-width="8" stroke-linecap="round"/>
+      <path d="M460 494q-22 22-38 2M460 494q22 22 38 2" fill="none" stroke="#23342F" stroke-width="8" stroke-linecap="round"/>
+      <path d="M444 512h34q14 0 14 16t-17 16q-17 0-17-16z" fill="#FF9AA2"/>
+
+      <!-- coleira -->
+      <path d="M330 560q120 54 240 0v42q-120 54-240 0z" fill="#4A9B8E"/>
+      <circle cx="450" cy="612" r="24" fill="#FFC857"/>
+    </g>
+
+    <!-- Espuma na cabeça -->
+    <g fill="#FFFFFF">
+      <circle cx="450" cy="252" r="52"/>
+      <circle cx="378" cy="288" r="40"/>
+      <circle cx="522" cy="288" r="40"/>
+      <circle cx="418" cy="228" r="30"/>
+      <circle cx="492" cy="234" r="26"/>
+    </g>
+
+    <!-- Espuma na água -->
+    <g fill="#FFFFFF">
+      <circle cx="200" cy="660" r="44"/>
+      <circle cx="266" cy="688" r="32"/>
+      <circle cx="700" cy="660" r="44"/>
+      <circle cx="636" cy="690" r="30"/>
+    </g>
+
+    <!-- Bolhas de sabão -->
+    <g fill="#FFFFFF" opacity=".85">
+      <circle cx="196" cy="352" r="34"/>
+      <circle cx="150" cy="470" r="20"/>
+      <circle cx="714" cy="430" r="27"/>
+      <circle cx="768" cy="536" r="16"/>
+      <circle cx="264" cy="196" r="18"/>
+    </g>
+    <g fill="#EAF5F3">
+      <circle cx="186" cy="342" r="9"/>
+      <circle cx="706" cy="422" r="7"/>
+    </g>
+  </g>
+</svg>

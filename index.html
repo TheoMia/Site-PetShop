@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4A9B8E">
+<title>Amigo Fiel — Banho, tosa e leva-e-traz gratuito para o seu pet</title>
+<meta name="description" content="Pet shop de bairro com banho e tosa, hidratação, ração, acessórios e hospedagem. Leva-e-traz gratuito na sua região e agendamento rápido pelo WhatsApp.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amigo Fiel — Seu pet merece todo cuidado do mundo">
+<meta property="og:description" content="Banho, tosa e muito carinho — com leva-e-traz gratuito na sua região.">
+<meta property="og:image" content="assets/img/hero-pet.svg">
+<meta property="og:locale" content="pt_BR">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%234A9B8E'/%3E%3Cellipse cx='16' cy='20' rx='6' ry='5' fill='%23FFC857'/%3E%3Ccircle cx='9' cy='13' r='2.6' fill='%23FFC857'/%3E%3Ccircle cx='23' cy='13' r='2.6' fill='%23FFC857'/%3E%3Ccircle cx='14' cy='9' r='2.4' fill='%23FFC857'/%3E%3Ccircle cx='20' cy='9' r='2.4' fill='%23FFC857'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Marca que o JS está ativo: sem ele, as seções .reveal já nascem visíveis. -->
+<script>document.documentElement.classList.add('js');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetStore",
+  "name": "Amigo Fiel",
+  "description": "Pet shop de bairro com banho e tosa, venda de ração e acessórios, hospedagem e leva-e-traz gratuito.",
+  "telephone": "+5511999999999",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua dos Ipês, 128",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "postalCode": "05432-000",
+    "addressCountry": "BR"
+  },
+  "openingHours": "Mo-Fr 08:00-19:00, Sa 08:00-16:00"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#hero" class="logo" aria-label="Amigo Fiel, início">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26">
+          <ellipse cx="16" cy="20.5" rx="6.2" ry="5.2" fill="currentColor"/>
+          <circle cx="8.8" cy="13" r="2.7" fill="currentColor"/>
+          <circle cx="23.2" cy="13" r="2.7" fill="currentColor"/>
+          <circle cx="13.8" cy="8.8" r="2.5" fill="currentColor"/>
+          <circle cx="20.2" cy="8.8" r="2.5" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="logo__text">Amigo&nbsp;Fiel</span>
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <ul class="nav__list">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+      <a class="btn btn--primary btn--sm nav__cta" href="#agendar" data-whatsapp
+         data-msg="Olá! Vim pelo site do Amigo Fiel e quero agendar banho e tosa.">
+        Agendar banho e tosa
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <span class="paw paw--1" aria-hidden="true"></span>
+    <span class="paw paw--2" aria-hidden="true"></span>
+    <span class="paw paw--3" aria-hidden="true"></span>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Pet shop de bairro · Banho e tosa
+        </p>
+        <h1 class="hero__title">Seu pet merece <em>todo cuidado</em> do mundo</h1>
+        <p class="hero__sub">
+          Banho, tosa e muito carinho — com leva-e-traz gratuito na sua região.
+          A gente busca, cuida e leva de volta.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#agendar" data-whatsapp
+             data-msg="Olá! Vim pelo site do Amigo Fiel e quero agendar banho e tosa para o meu pet.">
+            <svg class="btn__icon" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.2.3 0 .5.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.5-.1l.8-.9c.2-.2.3-.2.5-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.5Z"/>
+            </svg>
+            Agendar banho e tosa
+          </a>
+          <a class="btn btn--ghost" href="#servicos">Ver serviços</a>
+        </div>
+
+        <ul class="hero__facts">
+          <li><strong>Grátis</strong><span>Leva-e-traz na região</span></li>
+          <li><strong>2 dias</strong><span>Prazo médio de agenda</span></li>
+          <li><strong>Cães e gatos</strong><span>Serviços para os dois</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__media">
+        <img src="assets/img/hero-pet.svg" alt="Cachorro sorridente tomando banho no Amigo Fiel, cercado de espuma"
+             width="900" height="960" fetchpriority="high" decoding="async">
+        <div class="hero__badge">
+          <span class="hero__badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 16V9h11v7"/><path d="M14 11h3.5l2.5 3v2h-6"/>
+              <circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>
+            </svg>
+          </span>
+          <span class="hero__badge-text"><strong>Buscamos seu pet</strong>sem custo extra</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAIXA DE SELOS ============ -->
+  <section class="strip" aria-label="Nossos compromissos">
+    <div class="container strip__inner">
+      <p class="strip__item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V9h11v7"/><path d="M14 11h3.5l2.5 3v2h-6"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+        Leva-e-traz sem custo extra
+      </p>
+      <p class="strip__item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 5.3 6 9.6A6 6 0 0 1 6 12.6C6 8.3 12 3 12 3Z"/></svg>
+        Produtos hipoalergênicos
+      </p>
+      <p class="strip__item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6a4.6 4.6 0 0 0-7.9-2.4L12 7.1l-.9-.9a4.6 4.6 0 1 0-6.5 6.5l7.4 7.4 7.4-7.4a4.6 4.6 0 0 0 1.4-4Z"/></svg>
+        Equipe treinada e carinhosa
+      </p>
+      <p class="strip__item">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m9.5 15 1.8 1.8 3.2-3.4"/></svg>
+        Agendamento rápido pelo WhatsApp
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section sobre" id="sobre">
+    <div class="container sobre__inner">
+      <div class="sobre__media reveal">
+        <img src="assets/img/sobre-equipe.svg" alt="Equipe do Amigo Fiel no salão da loja, segurando um cachorro no colo"
+             width="880" height="820" loading="lazy" decoding="async">
+        <div class="sobre__stamp" aria-hidden="true">
+          <span>desde</span><strong>2012</strong>
+        </div>
+      </div>
+
+      <div class="sobre__content reveal">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Sobre a gente</p>
+        <h2 class="section__title">Nasceu do amor por animais — e continua assim</h2>
+        <p class="lead">
+          O Amigo Fiel nasceu do amor por animais. Cada pet que passa pela nossa loja é tratado
+          com o cuidado que ele merece, por uma equipe treinada e apaixonada pelo que faz.
+        </p>
+        <p>
+          Somos um pet shop de bairro: conhecemos os pets pelo nome, sabemos quem tem medo de
+          secador e quem adora água. É esse cuidado de perto que faz o tutor voltar — e o pet
+          entrar abanando o rabo.
+        </p>
+
+        <ul class="checklist">
+          <li>Atendimento com hora marcada, sem pet esperando em gaiola</li>
+          <li>Produtos suaves, escolhidos por tipo de pelo e de pele</li>
+          <li>Avisamos por WhatsApp quando o banho termina</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="section section--alt servicos" id="servicos">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Serviços</p>
+        <h2 class="section__title">Tudo o que o seu amigo precisa, num lugar só</h2>
+        <p class="section__sub">Do banho de rotina à hospedagem das férias — com transporte incluído.</p>
+      </header>
+
+      <ul class="cards">
+        <li class="card reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 11h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3Z"/>
+              <path d="M7 11V6.5A2.5 2.5 0 0 1 9.5 4c1.4 0 2.5 1.1 2.5 2.5"/>
+              <path d="M6 21l1-2M18 21l-1-2"/>
+            </svg>
+          </span>
+          <h3 class="card__title">Banho e tosa</h3>
+          <p>Banho completo com secagem, escovação e tosa no padrão da raça ou do jeito que o tutor prefere.</p>
+        </li>
+
+        <li class="card reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3s5.5 5.4 5.5 9.4A5.5 5.5 0 0 1 6.5 12.4C6.5 8.4 12 3 12 3Z"/>
+              <path d="M9.5 13.4a2.5 2.5 0 0 0 2.5 2.4"/>
+            </svg>
+          </span>
+          <h3 class="card__title">Hidratação e tosa higiênica</h3>
+          <p>Pelo macio e sem nós, com máscara hidratante. A higiênica pode ser feita entre um banho e outro.</p>
+        </li>
+
+        <li class="card reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 8h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 8Z"/>
+              <path d="M9 8V6.2A2.2 2.2 0 0 1 11.2 4h1.6A2.2 2.2 0 0 1 15 6.2V8"/>
+              <path d="M10 13.5h4"/>
+            </svg>
+          </span>
+          <h3 class="card__title">Ração e acessórios</h3>
+          <p>Marcas premium, petiscos, coleiras, brinquedos e camas — com indicação honesta para cada fase da vida.</p>
+        </li>
+
+        <li class="card reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 11 12 4l8 7"/>
+              <path d="M6 10.5V19a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19v-8.5"/>
+              <path d="M9.5 20.5v-4a2.5 2.5 0 0 1 5 0v4"/>
+            </svg>
+          </span>
+          <h3 class="card__title">Hospedagem</h3>
+          <p>Seu pet em casa quando você viaja: espaço climatizado, passeios no dia e fotos pra você ficar tranquilo.</p>
+        </li>
+
+        <li class="card card--highlight reveal">
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 16V9h11v7"/><path d="M14 11h3.5l2.5 3v2h-6"/>
+              <circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>
+            </svg>
+          </span>
+          <h3 class="card__title">Leva-e-traz gratuito</h3>
+          <p>A gente busca na sua porta e devolve limpinho. Sem taxa, dentro da nossa área de atendimento.</p>
+          <span class="card__tag">Incluso</span>
+        </li>
+      </ul>
+
+      <div class="servicos__cta reveal">
+        <a class="btn btn--primary" href="#agendar" data-whatsapp
+           data-msg="Olá! Quero saber os valores dos serviços do Amigo Fiel.">
+          Agendar banho e tosa
+        </a>
+        <p class="servicos__note">Valores por porte e tipo de pelo — mandamos a tabela pelo WhatsApp na hora.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIFERENCIAIS ============ -->
+  <section class="section diferenciais" id="diferenciais">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Por que o Amigo Fiel</p>
+        <h2 class="section__title">O cuidado que a gente tem com o seu, a gente teria com o nosso</h2>
+      </header>
+
+      <ul class="dif">
+        <li class="dif__item reveal">
+          <span class="dif__num" aria-hidden="true">01</span>
+          <h3>Leva-e-traz sem custo extra</h3>
+          <p>Nada de trânsito nem pelo no carro: buscamos e devolvemos no horário combinado, de graça na região.</p>
+        </li>
+        <li class="dif__item reveal">
+          <span class="dif__num" aria-hidden="true">02</span>
+          <h3>Produtos hipoalergênicos</h3>
+          <p>Shampoos suaves e sem corante, indicados para pets com pele sensível, alergia ou dermatite.</p>
+        </li>
+        <li class="dif__item reveal">
+          <span class="dif__num" aria-hidden="true">03</span>
+          <h3>Equipe treinada e carinhosa</h3>
+          <p>Profissionais que sabem lidar com pet medroso, idoso ou agitado — no ritmo dele, sem sedação.</p>
+        </li>
+        <li class="dif__item reveal">
+          <span class="dif__num" aria-hidden="true">04</span>
+          <h3>Agendamento rápido pelo WhatsApp</h3>
+          <p>Sem formulário e sem espera: você manda mensagem, a gente responde com os horários livres.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="section section--alt depo" id="depoimentos">
+    <div class="container">
+      <header class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Quem já é da casa</p>
+        <h2 class="section__title">Tutores (e pets) que voltam sempre</h2>
+      </header>
+
+      <ul class="depo__list">
+        <li class="depo__card reveal">
+          <p class="depo__stars" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <blockquote>“O leva-e-traz salvou minha rotina. Buscam a Mel na hora marcada e ela volta cheirosa e tranquila, sem stress nenhum.”</blockquote>
+          <div class="depo__who">
+            <span class="depo__avatar" aria-hidden="true">C</span>
+            <span><strong>Carla M.</strong>tutora da Mel, shih-tzu</span>
+          </div>
+        </li>
+        <li class="depo__card reveal">
+          <p class="depo__stars" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <blockquote>“Meu gato odiava banho em qualquer lugar. Aqui têm paciência de verdade com felino — e isso não tem preço.”</blockquote>
+          <div class="depo__who">
+            <span class="depo__avatar" aria-hidden="true">R</span>
+            <span><strong>Rodrigo A.</strong>tutor do Simba, siamês</span>
+          </div>
+        </li>
+        <li class="depo__card reveal">
+          <p class="depo__stars" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <blockquote>“Deixei o Thor hospedado por dez dias e recebia foto todo dia. Voltou igualzinho saiu: feliz e bem cuidado.”</blockquote>
+          <div class="depo__who">
+            <span class="depo__avatar" aria-hidden="true">J</span>
+            <span><strong>Juliana P.</strong>tutora do Thor, golden retriever</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq" id="duvidas">
+    <div class="container faq__inner">
+      <header class="section__head section__head--left reveal">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Dúvidas frequentes</p>
+        <h2 class="section__title">Antes de agendar</h2>
+        <p class="section__sub">Ficou alguma pergunta? Chama no WhatsApp que a gente responde rapidinho.</p>
+      </header>
+
+      <div class="acc reveal">
+        <div class="acc__item">
+          <h3>
+            <button class="acc__trigger" id="q1" aria-expanded="false" aria-controls="a1">
+              O leva-e-traz tem custo?
+              <span class="acc__chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="a1" role="region" aria-labelledby="q1" hidden>
+            <p>Não, é gratuito dentro da nossa área de atendimento. Manda seu endereço no WhatsApp que a gente confirma se você está na área.</p>
+          </div>
+        </div>
+
+        <div class="acc__item">
+          <h3>
+            <button class="acc__trigger" id="q2" aria-expanded="false" aria-controls="a2">
+              Vocês atendem gatos também?
+              <span class="acc__chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="a2" role="region" aria-labelledby="q2" hidden>
+            <p>Sim, temos serviços específicos para felinos, com manejo e horários mais tranquilos para reduzir o estresse do gato.</p>
+          </div>
+        </div>
+
+        <div class="acc__item">
+          <h3>
+            <button class="acc__trigger" id="q3" aria-expanded="false" aria-controls="a3">
+              Preciso levar a carteira de vacinação?
+              <span class="acc__chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="a3" role="region" aria-labelledby="q3" hidden>
+            <p>Sim, para hospedagem é obrigatório. É a forma de proteger todos os pets que ficam na loja.</p>
+          </div>
+        </div>
+
+        <div class="acc__item">
+          <h3>
+            <button class="acc__trigger" id="q4" aria-expanded="false" aria-controls="a4">
+              Qual o prazo médio de agendamento?
+              <span class="acc__chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="a4" role="region" aria-labelledby="q4" hidden>
+            <p>Normalmente conseguimos encaixar em até 2 dias. Em semanas de feriado, vale chamar com um pouco mais de antecedência.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="cta" id="agendar">
+    <span class="paw paw--4" aria-hidden="true"></span>
+    <span class="paw paw--5" aria-hidden="true"></span>
+
+    <div class="container cta__inner reveal">
+      <h2 class="cta__title">Agende o banho do seu pet e a gente cuida do resto</h2>
+      <p class="cta__sub">
+        Você escolhe o horário, a gente busca na sua porta. Resposta pelo WhatsApp em poucos minutos,
+        de segunda a sábado.
+      </p>
+
+      <div class="cta__actions">
+        <a class="btn btn--yellow btn--lg" href="#agendar" data-whatsapp
+           data-msg="Olá! Quero agendar o banho do meu pet pelo site do Amigo Fiel.">
+          <svg class="btn__icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.2.3 0 .5.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.5-.1l.8-.9c.2-.2.3-.2.5-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.5Z"/>
+          </svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a class="btn btn--outline-light btn--lg" href="tel:+5511999999999">(11) 99999-9999</a>
+      </div>
+
+      <p class="cta__note">Rua dos Ipês, 128 — Vila Nova · Seg a sex 8h–19h · Sáb 8h–16h</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#hero" class="logo logo--footer" aria-label="Amigo Fiel, início">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24">
+            <ellipse cx="16" cy="20.5" rx="6.2" ry="5.2" fill="currentColor"/>
+            <circle cx="8.8" cy="13" r="2.7" fill="currentColor"/>
+            <circle cx="23.2" cy="13" r="2.7" fill="currentColor"/>
+            <circle cx="13.8" cy="8.8" r="2.5" fill="currentColor"/>
+            <circle cx="20.2" cy="8.8" r="2.5" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo__text">Amigo&nbsp;Fiel</span>
+      </a>
+      <p>Banho, tosa e carinho de verdade — com leva-e-traz gratuito no bairro.</p>
+    </div>
+
+    <div class="footer__col">
+      <h2>Serviços</h2>
+      <ul>
+        <li><a href="#servicos">Banho e tosa</a></li>
+        <li><a href="#servicos">Hidratação e higiênica</a></li>
+        <li><a href="#servicos">Ração e acessórios</a></li>
+        <li><a href="#servicos">Hospedagem</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h2>Contato</h2>
+      <ul>
+        <li><a href="tel:+5511999999999">(11) 99999-9999</a></li>
+        <li><a href="mailto:contato@amigofiel.com.br">contato@amigofiel.com.br</a></li>
+        <li>Rua dos Ipês, 128 — Vila Nova</li>
+        <li>Seg a sex 8h–19h · Sáb 8h–16h</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="ano">2026</span> Amigo Fiel · CNPJ 00.000.000/0001-00</p>
+    <p>Feito com carinho para quem cuida de pets.</p>
+  </div>
+</footer>
+
+<!-- Botão fixo de WhatsApp -->
+<a class="wa-float" id="waFloat" data-whatsapp
+   data-msg="Olá! Vim pelo site do Amigo Fiel e gostaria de tirar uma dúvida."
+   aria-label="Falar com o Amigo Fiel no WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+    <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.5-.3.3c-.1.1-.2.3 0 .5.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.2.1.4.1.5-.1l.8-.9c.2-.2.3-.2.5-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.5Z"/>
+  </svg>
+  <span class="wa-float__label">Agendar</span>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

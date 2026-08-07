@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 820" width="880" height="820" role="img" aria-label="Equipe do pet shop no salão da loja com um cachorro">
+  <title>Equipe do Amigo Fiel no salão da loja</title>
+
+  <!-- Ilustração provisória — substituir por foto real (~880x820) -->
+  <defs>
+    <clipPath id="frameSobre"><rect width="880" height="820"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frameSobre)">
+    <!-- Parede e piso -->
+    <rect width="880" height="820" fill="#FFF6E2"/>
+    <rect y="620" width="880" height="200" fill="#EAF5F3"/>
+
+    <!-- Prateleira com produtos -->
+    <g>
+      <rect x="70" y="150" width="300" height="16" rx="8" fill="#E4BE92"/>
+      <rect x="96" y="86" width="44" height="64" rx="10" fill="#4A9B8E"/>
+      <rect x="152" y="100" width="38" height="50" rx="9" fill="#FFC857"/>
+      <rect x="202" y="78" width="52" height="72" rx="12" fill="#F0B02F"/>
+      <rect x="266" y="104" width="40" height="46" rx="9" fill="#9FD4CB"/>
+      <circle cx="336" cy="128" r="22" fill="#FF9AA2"/>
+
+      <rect x="70" y="300" width="300" height="16" rx="8" fill="#E4BE92"/>
+      <rect x="100" y="238" width="56" height="62" rx="12" fill="#FFC857"/>
+      <rect x="170" y="252" width="44" height="48" rx="10" fill="#4A9B8E"/>
+      <rect x="228" y="230" width="46" height="70" rx="11" fill="#9FD4CB"/>
+      <rect x="288" y="256" width="52" height="44" rx="10" fill="#F0B02F"/>
+    </g>
+
+    <!-- Placa da loja -->
+    <g>
+      <rect x="560" y="96" width="250" height="120" rx="34" fill="#4A9B8E"/>
+      <g fill="#FFC857">
+        <ellipse cx="685" cy="168" rx="26" ry="22"/>
+        <circle cx="655" cy="137" r="11"/>
+        <circle cx="715" cy="137" r="11"/>
+        <circle cx="676" cy="119" r="10"/>
+        <circle cx="702" cy="119" r="10"/>
+      </g>
+    </g>
+
+    <!-- Bancada de atendimento -->
+    <rect x="60" y="600" width="760" height="46" rx="23" fill="#FFC857"/>
+    <rect x="96" y="646" width="688" height="120" rx="30" fill="#FDF1E2"/>
+
+    <!-- Pessoa 1 (esquerda) -->
+    <g>
+      <path d="M236 600V486a76 76 0 0 1 152 0v114z" fill="#4A9B8E"/>
+      <path d="M312 410a58 58 0 0 1 58 58v6h-116v-6a58 58 0 0 1 58-58z" fill="#23342F" opacity=".85"/>
+      <circle cx="312" cy="404" r="52" fill="#F0C9A5"/>
+      <path d="M260 396a52 52 0 0 1 104 0 66 66 0 0 0-104 0z" fill="#3A2A1E"/>
+      <path d="M282 414q12 14 26 14t22-14" fill="none" stroke="#23342F" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="292" cy="392" r="5" fill="#23342F"/>
+      <circle cx="334" cy="392" r="5" fill="#23342F"/>
+      <!-- avental -->
+      <path d="M282 508h60v92h-60z" fill="#FFC857" opacity=".9"/>
+      <!-- braço abraçando o pet -->
+      <path d="M372 520q66 22 78 72" fill="none" stroke="#4A9B8E" stroke-width="34" stroke-linecap="round"/>
+    </g>
+
+    <!-- Pessoa 2 (direita) -->
+    <g>
+      <path d="M600 600V498a68 68 0 0 1 136 0v102z" fill="#3A7E73"/>
+      <circle cx="668" cy="426" r="48" fill="#E4B183"/>
+      <path d="M622 414a46 46 0 0 1 92 0q4-52-46-52t-46 52z" fill="#23342F"/>
+      <path d="M646 440q10 12 22 12t20-12" fill="none" stroke="#23342F" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="650" cy="420" r="5" fill="#23342F"/>
+      <circle cx="688" cy="420" r="5" fill="#23342F"/>
+      <!-- braço acenando -->
+      <path d="M604 528q-46 10-58 54" fill="none" stroke="#3A7E73" stroke-width="32" stroke-linecap="round"/>
+    </g>
+
+    <!-- Cachorro no colo -->
+    <g>
+      <ellipse cx="472" cy="586" rx="94" ry="76" fill="#F7E0C3"/>
+      <ellipse cx="404" cy="514" rx="30" ry="52" fill="#E4BE92" transform="rotate(-14 404 514)"/>
+      <ellipse cx="540" cy="514" rx="30" ry="52" fill="#E4BE92" transform="rotate(14 540 514)"/>
+      <circle cx="472" cy="510" r="86" fill="#F7E0C3"/>
+      <ellipse cx="518" cy="486" rx="32" ry="28" fill="#E4BE92"/>
+      <path d="M424 496q14-16 28 0" fill="none" stroke="#23342F" stroke-width="8" stroke-linecap="round"/>
+      <path d="M508 496q14-16 28 0" fill="none" stroke="#23342F" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="478" cy="556" rx="46" ry="34" fill="#FDF1E2"/>
+      <ellipse cx="478" cy="540" rx="16" ry="12" fill="#23342F"/>
+      <path d="M478 552v12" stroke="#23342F" stroke-width="6" stroke-linecap="round"/>
+      <path d="M478 564q-14 14-24 2M478 564q14 14 24 2" fill="none" stroke="#23342F" stroke-width="6" stroke-linecap="round"/>
+      <path d="M466 576h24q10 0 10 11t-12 11q-12 0-12-11z" fill="#FF9AA2"/>
+      <path d="M396 604q76 34 152 0v28q-76 34-152 0z" fill="#4A9B8E"/>
+    </g>
+
+    <!-- Vaso de planta -->
+    <g>
+      <path d="M796 700h64l-10 88h-44z" fill="#F0B02F"/>
+      <path d="M828 700q-46-16-46-64 46 6 46 64zM828 700q46-16 46-64-46 6-46 64z" fill="#4A9B8E"/>
+    </g>
+  </g>
+</svg>
